@@ -90,18 +90,6 @@ jobs:
         run: |
           bash hellen-one/bin/step2_copy_with_docker.sh
 
-      - name: Fix Hellen-One script permissions
-        run: |
-          echo "Working directory:"
-          pwd
-
-          echo "Before:"
-          ls -l hellen-one/bin/check_all.sh
-
-          find hellen-one/bin -type f -name "*.sh" -exec chmod 755 {} \;
-
-          echo "After:"
-          ls -l hellen-one/bin/check_all.sh
 
       - name: 3. Create Board
         run: |
